@@ -138,8 +138,7 @@
             "bindings",
             "enterprise-patterns",
             "html-template",
-            "markdown-template",
-            "nodejs-ws-template"
+            "markdown-template"
         ],
         "githubID": 242119
     },
@@ -276,7 +275,9 @@
             "website",
             "parser-js",
             "studio",
-            "openapi-schema-parser"
+            "openapi-schema-parser",
+            "optimizer",
+            "bundler"
         ],
         "githubID": 44585452
     },
