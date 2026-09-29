@@ -8,6 +8,7 @@
         "availableForHire": true,
         "isTscMember": true,
         "tscMemberSince": "2023-07-13",
+        "isBoardMember": true,
         "repos": [
             "website",
             "conference-website",
@@ -38,26 +39,13 @@
         "availableForHire": true,
         "isTscMember": true,
         "tscMemberSince": "2025-01-13",
+        "isBoardMember": true,
         "repos": [
             "parser-js",
             "openapi-schema-parser",
             "cli"
         ],
         "githubID": 60972989
-    },
-    {
-        "name": "Abir Pal",
-        "linkedin": "imabp",
-        "slack": "U01S8EQ9LQ2",
-        "twitter": "imabptweets",
-        "github": "imabp",
-        "availableForHire": false,
-        "isTscMember": true,
-        "tscMemberSince": "2023-07-05",
-        "repos": [
-            "problem"
-        ],
-        "githubID": 53480076
     },
     {
         "name": "Akshat Nema",
@@ -136,7 +124,6 @@
             "extensions-catalog",
             "converter-js",
             "bindings",
-            "enterprise-patterns",
             "html-template",
             "markdown-template"
         ],
@@ -177,17 +164,11 @@
             "generator",
             "extensions-catalog",
             "bindings",
-            "enterprise-patterns",
             "html-template",
             "markdown-template",
-            "nodejs-template",
-            "nodejs-ws-template",
-            "java-spring-template",
             ".github",
-            "template-for-generator-templates",
             "community",
-            "diff",
-            "chatbot"
+            "diff"
         ],
         "githubID": 6995927
     },
@@ -208,12 +189,9 @@
             "studio",
             "html-template",
             "markdown-template",
-            "template-for-generator-templates",
             "modelina",
             "diff",
-            "chatbot",
-            "EDAVisualiser",
-            "problem"
+            "EDAVisualiser"
         ],
         "githubID": 20404945
     },
@@ -228,8 +206,7 @@
         "tscMemberSince": "2023-07-05",
         "repos": [
             "asyncapi-react",
-            "conference-website",
-            "chatbot"
+            "conference-website"
         ],
         "githubID": 40604284
     },
@@ -271,11 +248,13 @@
         "availableForHire": true,
         "isTscMember": true,
         "tscMemberSince": "2023-11-30",
+        "isBoardMember": true,
         "repos": [
             "website",
             "parser-js",
             "studio",
             "openapi-schema-parser",
+            "cli",
             "optimizer",
             "bundler"
         ],
@@ -327,19 +306,6 @@
             "bundler"
         ],
         "githubID": 41781438
-    },
-    {
-        "name": "Semen Tenishchev",
-        "github": "Tenischev",
-        "linkedin": "semen-tenishchev",
-        "availableForHire": true,
-        "slack": "U011D1DAU6S",
-        "isTscMember": true,
-        "tscMemberSince": "2023-07-05",
-        "repos": [
-            "java-spring-template"
-        ],
-        "githubID": 4137916
     },
     {
         "name": "Samridhi Agrawal",
@@ -702,6 +668,18 @@
             "generator"
         ],
         "githubID": 114283933
+    },
+    {
+        "name": "Ruchi Pakhle",
+        "github": "Ruchip16",
+        "slack": "U02L0Q7JMQX",
+        "twitter": "Ruchicodess",
+        "availableForHire": true,
+        "isTscMember": true,
+        "repos": [
+            "vs-asyncapi-preview"
+        ],
+        "githubID": 72685035
     },
     {
         "name": "TenzDelek",
