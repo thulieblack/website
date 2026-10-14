@@ -26,6 +26,7 @@
         "isTscMember": true,
         "tscMemberSince": "2023-07-05",
         "repos": [
+            "cli",
             "diff"
         ],
         "githubID": 54525741
@@ -104,6 +105,7 @@
         "repos": [
             "spec",
             "spec-json-schemas",
+            "parser-js",
             "bindings",
             "avro-schema-parser",
             "java-template"
@@ -167,6 +169,7 @@
             "html-template",
             "markdown-template",
             ".github",
+            "cli",
             "community",
             "diff"
         ],
@@ -190,6 +193,7 @@
             "html-template",
             "markdown-template",
             "modelina",
+            "cli",
             "diff",
             "EDAVisualiser"
         ],
@@ -254,6 +258,7 @@
             "parser-js",
             "studio",
             "openapi-schema-parser",
+            "conference-website",
             "cli",
             "optimizer",
             "bundler"
